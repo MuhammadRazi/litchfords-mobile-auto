@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Litchford's Automotive &amp; Mobile Repair — We Come To You | Smyrna &amp; Murfreesboro, TN</title>
+<meta name="description" content="Litchford's Automotive & Mobile Repair — honest, reliable mobile mechanic serving Smyrna, Murfreesboro and Middle Tennessee. 20 years experience. Brakes, A/C, alternators, starters, diagnostics and more — we come to you. Call or text 615-427-2172.">
+<meta property="og:title" content="Litchford's Automotive &amp; Mobile Repair — Smyrna, TN">
+<meta property="og:description" content="Honest & reliable mobile mechanic. We come to you. 20 years experience. Call or text 615-427-2172.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#B3272D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Cabin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F8F5ED; --cream-2:#F0EBDC; --tan:#DCC78D; --tan-lt:#EFE4C4;
+  --red:#B3272D; --red-dk:#8E1D22; --char:#22252A; --char-2:#2E323A;
+  --slate:#5A6069; --mute:#8A9099; --white:#FFF;
+  --line:rgba(34,37,42,.13); --ok:#2E7D46;
+  --shadow:0 14px 40px rgba(34,37,42,.12);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+button,a,input,summary,.sym{touch-action:manipulation;-webkit-tap-highlight-color:rgba(179,39,45,.2)}
+button{font-family:inherit;color:inherit}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{background:var(--cream);color:var(--slate);font-family:'Cabin',system-ui,sans-serif;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Zilla Slab',Georgia,serif;color:var(--char);line-height:1.12;font-weight:700}
+a{color:var(--red);text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+img{max-width:100%;height:auto;display:block}
+.ico{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+/* .wrap owns horizontal padding. Sections use padding-top/bottom ONLY. */
+.wrap{max-width:1180px;margin:0 auto;padding-left:40px;padding-right:40px}
+@media(max-width:900px){.wrap{padding-left:30px;padding-right:30px}}
+@media(max-width:640px){.wrap{padding-left:24px;padding-right:24px}}
+section{padding-top:74px;padding-bottom:74px}
+h2{font-size:clamp(29px,4.3vw,48px)}
+.sec-head{max-width:640px;margin-bottom:36px}
+.lead{margin-top:12px;font-size:16.5px;max-width:540px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-family:'Cabin';font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--red);background:var(--white);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:'Zilla Slab';font-weight:700;font-size:15.5px;padding:14px 26px;border:none;cursor:pointer;border-radius:7px;transition:transform .15s,box-shadow .15s,background .15s,border-color .15s,color .15s}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 8px 22px rgba(179,39,45,.28)}
+.btn-red:hover{background:var(--red-dk);transform:translateY(-2px)}
+.btn-dark{background:var(--char);color:#fff}
+.btn-dark:hover{background:var(--char-2);transform:translateY(-2px)}
+.btn-out{background:var(--white);color:var(--char);border:1.5px solid var(--line)}
+.btn-out:hover{border-color:var(--red);color:var(--red)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.26)}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+/* TOPBAR + NAV */
+.topbar{background:var(--char);color:#C3C8CF;font-size:13px}
+.topbar-in{max-width:1180px;margin:0 auto;padding:8px 40px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar a{color:#fff;font-weight:700}
+.topbar b{color:var(--tan)}
+@media(max-width:640px){.topbar-in{padding:8px 24px;justify-content:center;text-align:center}}
+.nav{background:rgba(248,245,237,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+.nav-in{max-width:1180px;margin:0 auto;padding:9px 40px;display:flex;align-items:center;gap:12px}
+@media(max-width:640px){.nav-in{padding:8px 18px;gap:8px}}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto;min-width:0}
+.brand img{height:48px;width:48px;border-radius:50%;border:2px solid var(--tan);background:#fff;flex-shrink:0}
+.brand .bt{font-family:'Zilla Slab';font-weight:700;font-size:16.5px;color:var(--char);line-height:1.1;white-space:nowrap}
+.brand .bt small{display:block;font-family:'Cabin';font-weight:700;font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-top:2px}
+.nav-links{display:flex;gap:18px;align-items:center}
+.nav-links a{font-family:'Zilla Slab';font-size:15px;font-weight:600;color:var(--char)}
+.nav-links a:hover{color:var(--red)}
+.nav-actions{display:flex;gap:6px;align-items:center;flex-shrink:0}
+.nav-txt{background:var(--white);color:var(--char)!important;border:1.5px solid var(--line);padding:9px 13px;border-radius:7px;font-family:'Zilla Slab';font-weight:600;font-size:13.5px;display:inline-flex;align-items:center;gap:6px}
+.nav-txt:hover{border-color:var(--red);color:var(--red)!important}
+.nav-cta{background:var(--red);color:#fff!important;padding:10px 16px;border-radius:7px;font-family:'Zilla Slab';font-weight:700;font-size:13.5px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.nav-cta:hover{background:var(--red-dk)}
+.nav-tog{display:none;background:var(--white);border:1.5px solid var(--line);border-radius:6px;color:var(--char);font-size:16px;padding:7px 10px;cursor:pointer}
+@media(max-width:980px){
+  .nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--white);border-bottom:1px solid var(--line);padding:10px 24px 16px;gap:2px;display:none;z-index:60;box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 2px}
+  .nav-tog{display:block}
+}
+@media(max-width:520px){
+  .brand .bt{font-size:13.5px}.brand img{height:40px;width:40px}
+  .nav-txt span,.nav-cta span{display:none}
+  .nav-txt,.nav-cta{padding:9px 11px}
+}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;background:var(--char)}
+.hero .bg{position:absolute;inset:0;background-image:url('images/hero.jpg');background-size:cover;background-position:center 62%}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(24,26,30,.93) 0%,rgba(24,26,30,.74) 44%,rgba(24,26,30,.24) 100%)}
+.hero-in{position:relative;z-index:2;padding-top:70px;padding-bottom:74px;max-width:1180px;margin:0 auto}
+.hero .tag{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:var(--tan)}
+.hero h1{font-size:clamp(33px,5vw,62px);color:#fff;max-width:700px;margin-top:16px}
+.hero h1 .r{color:var(--tan)}
+.hero .sub{margin-top:18px;font-size:18px;max-width:470px;color:#D3D7DC}
+.hero .sub b{color:#fff;font-weight:700}
+.hero .ctas{margin-top:26px;display:flex;gap:11px;flex-wrap:wrap}
+.hero .chips{margin-top:22px;display:flex;gap:7px;flex-wrap:wrap}
+.hero .chips span{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:6px;padding:7px 11px}
+.hero .chips .ico{width:13px;height:13px;color:var(--tan);stroke-width:2.6}
+@media(max-width:640px){.hero-in{padding-top:48px;padding-bottom:54px}}
+
+/* TRUST */
+.trust{background:var(--white);border-bottom:1px solid var(--line)}
+.trust-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px}
+.trust-i{display:flex;align-items:center;gap:10px;color:var(--char);font-weight:700;font-size:14.5px;font-family:'Zilla Slab'}
+.trust-i .ti{width:34px;height:34px;border-radius:50%;background:var(--tan-lt);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.trust-i .ti .ico{width:17px;height:17px;color:var(--red)}
+.trust-i small{display:block;font-family:'Cabin';font-weight:500;font-size:12px;color:var(--mute)}
+
+/* SYMPTOM CHECKER */
+.dx{background:var(--cream-2);border-bottom:1px solid var(--line)}
+.dx-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:32px;align-items:start}
+.syms{display:flex;flex-wrap:wrap;gap:8px}
+.sym{display:inline-flex;align-items:center;gap:8px;font-family:'Cabin';font-weight:600;font-size:13.5px;color:var(--char);background:var(--white);border:1.5px solid var(--line);border-radius:8px;padding:10px 13px;cursor:pointer;transition:all .14s;text-align:left}
+.sym .ico{width:16px;height:16px;color:var(--mute)}
+.sym:hover{border-color:var(--red);transform:translateY(-2px)}
+.sym.on{background:var(--red);color:#fff;border-color:var(--red)}
+.sym.on .ico{color:#fff}
+.dxr{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px;box-shadow:var(--shadow);position:sticky;top:84px}
+.dxr .dh{display:flex;align-items:flex-start;gap:12px;margin-bottom:12px}
+.dxr .di{width:42px;height:42px;border-radius:9px;background:var(--tan-lt);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.dxr .di .ico{width:22px;height:22px;color:var(--red)}
+.dxr h3{font-size:21px}
+.dxr .dsub{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mute);margin-top:2px}
+.dxr .blk{margin-top:14px}
+.dxr .blk h4{font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--mute);margin-bottom:7px;font-family:'Cabin'}
+.dxr ul{list-style:none;display:grid;gap:5px}
+.dxr li{font-size:14.5px;color:var(--char);display:flex;gap:8px;align-items:flex-start}
+.dxr li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--red);margin-top:8px;flex-shrink:0}
+.dxr .note{margin-top:14px;background:var(--tan-lt);border-left:3px solid var(--red);border-radius:6px;padding:11px 13px;font-size:13.5px;color:var(--char);line-height:1.55}
+.dxr .note b{font-family:'Zilla Slab'}
+.dx-acts{margin-top:16px;display:grid;gap:8px}
+.dx-note{margin-top:11px;font-size:11.5px;color:var(--mute);line-height:1.55}
+@media(max-width:900px){.dx-grid{grid-template-columns:1fr}.dxr{position:static}}
+
+/* SERVICES */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.svc{background:var(--white);border:1px solid var(--line);border-radius:11px;padding:22px 20px;transition:transform .18s,box-shadow .18s}
+.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.svc .si{width:38px;height:38px;border-radius:8px;background:var(--tan-lt);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.svc .si .ico{width:20px;height:20px;color:var(--red)}
+.svc h3{font-size:17px;margin-bottom:5px}
+.svc p{font-size:13.5px;line-height:1.6}
+@media(max-width:900px){.svc-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.svc-grid{grid-template-columns:1fr}}
+
+/* OFFER */
+.offer{background:var(--char);border-radius:14px;padding:36px 34px;display:grid;grid-template-columns:1fr auto;gap:26px;align-items:center;box-shadow:var(--shadow)}
+.offer .ot{font-family:'Cabin';font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--tan)}
+.offer h3{color:#fff;font-size:clamp(24px,3.2vw,34px);margin:8px 0}
+.offer p{color:#B8BDC4;font-size:15px;max-width:460px}
+.offer .price{text-align:center;background:var(--red);border-radius:12px;padding:20px 26px;flex-shrink:0}
+.offer .price .p{font-family:'Zilla Slab';font-weight:700;font-size:44px;color:#fff;line-height:1}
+.offer .price .l{font-family:'Cabin';font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#F3C9CB;margin-top:2px}
+@media(max-width:760px){.offer{grid-template-columns:1fr;text-align:center;padding:28px 22px}.offer p{margin:0 auto}.offer .price{justify-self:center}}
+
+/* WHY / anti-dealership */
+.why{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.vs-c{border-radius:12px;padding:24px 22px;border:1px solid var(--line)}
+.vs-c.them{background:var(--cream-2)}
+.vs-c.us{background:var(--char);border-color:var(--char)}
+.vs-c h3{font-size:18px;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.vs-c.us h3{color:#fff}
+.vs-c ul{list-style:none;display:grid;gap:8px}
+.vs-c li{font-size:14.5px;display:flex;gap:9px;align-items:flex-start;line-height:1.55}
+.vs-c.them li{color:var(--slate)}
+.vs-c.us li{color:#C9CED4}
+.vs-c li .ico{width:16px;height:16px;margin-top:3px;flex-shrink:0}
+.vs-c.them li .ico{color:var(--mute)}
+.vs-c.us li .ico{color:var(--tan)}
+@media(max-width:760px){.vs{grid-template-columns:1fr}}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:16px}
+.why-c{background:var(--cream);border:1px solid var(--line);border-radius:11px;padding:20px 18px}
+.why-c .ico{width:22px;height:22px;color:var(--red);margin-bottom:10px}
+.why-c h3{font-size:15.5px;margin-bottom:4px}
+.why-c p{font-size:13px;line-height:1.6}
+@media(max-width:900px){.why-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.why-grid{grid-template-columns:1fr}}
+
+/* GALLERY */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.cell{position:relative;border-radius:11px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:var(--cream-2);aspect-ratio:3/4}
+.cell.wide{grid-column:span 2;aspect-ratio:4/3}
+.cell img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.cell:hover img{transform:scale(1.06)}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:22px 13px 11px;background:linear-gradient(transparent,rgba(24,26,30,.9));color:#fff;font-family:'Zilla Slab';font-weight:600;font-size:13.5px;pointer-events:none}
+.cap small{display:block;font-family:'Cabin';font-weight:700;font-size:10.5px;color:var(--tan);letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+@media(max-width:880px){.gal{grid-template-columns:repeat(2,1fr)}.cell.wide{grid-column:span 2}}
+.lb{position:fixed;inset:0;background:rgba(16,18,21,.95);z-index:96;display:none;align-items:center;justify-content:center;padding:22px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:94vw;max-height:88vh;border-radius:8px;object-fit:contain}
+.lb .x{position:absolute;top:14px;right:20px;color:#fff;font-size:32px;cursor:pointer;line-height:1;background:none;border:none}
+
+/* AREA / HOURS */
+.hp{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px}
+.hp-card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px;box-shadow:var(--shadow)}
+.hp-card h3{font-size:17px;margin-bottom:12px;display:flex;align-items:center;gap:9px}
+.hp-card h3 .ico{width:18px;height:18px;color:var(--red)}
+.hrow{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.hrow:last-child{border:none}
+.hrow b{color:var(--char);font-weight:700}
+.hrow.closed b{color:var(--mute)}
+.areas{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}
+.areas span{font-family:'Zilla Slab';font-size:13.5px;font-weight:600;color:var(--char);background:var(--cream-2);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
+.areas span.home{background:var(--red);color:#fff;border-color:var(--red)}
+@media(max-width:760px){.hp{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq{max-width:820px}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:9px;margin-bottom:9px;overflow:hidden}
+.faq-item summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 20px;font-family:'Zilla Slab';font-size:16.5px;font-weight:600;color:var(--char)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:21px;color:var(--red);flex-shrink:0;transition:transform .2s}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item .fb{padding:0 20px 17px;font-size:14.5px}
+
+/* CTA */
+.cta{position:relative;overflow:hidden;border-radius:16px;padding:52px 34px;text-align:center;background:linear-gradient(120deg,var(--red-dk),var(--red));box-shadow:var(--shadow)}
+.cta h2{color:#fff;font-size:clamp(27px,4.2vw,48px)}
+.cta h2 .t{color:var(--tan)}
+.cta p{margin:12px auto 0;max-width:470px;font-size:16.5px;color:#F6D9DA}
+.cta-opts{margin-top:26px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:840px;margin-left:auto;margin-right:auto}
+.opt{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);border-radius:10px;padding:20px 12px;transition:transform .16s,background .16s;display:block;text-align:center}
+.opt:hover{transform:translateY(-3px);background:rgba(255,255,255,.22)}
+.opt .ico{width:21px;height:21px;color:var(--tan);margin:0 auto 8px}
+.opt .ot{font-family:'Zilla Slab';font-size:15px;color:#fff;font-weight:700}
+.opt .os{font-size:11.5px;color:#F1C4C6;font-weight:500;margin-top:2px}
+.opt.primary{background:#fff;border-color:#fff}
+.opt.primary .ico{color:var(--red)}
+.opt.primary .ot{color:var(--char)}
+.opt.primary .os{color:var(--slate)}
+@media(max-width:820px){.cta-opts{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.cta-opts{grid-template-columns:1fr}.cta{padding:36px 18px}}
+
+/* STICKY MOBILE CONTACT BAR — "call, text, or message us" */
+.sticky{display:none;position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--char);border-top:2px solid var(--red);padding:8px 10px;gap:7px;box-shadow:0 -6px 24px rgba(0,0,0,.3)}
+.sticky a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 4px;border-radius:7px;color:#fff;font-family:'Zilla Slab';font-weight:700;font-size:12.5px;background:rgba(255,255,255,.08)}
+.sticky a.p{background:var(--red)}
+.sticky a .ico{width:18px;height:18px;color:var(--tan)}
+.sticky a.p .ico{color:#fff}
+@media(max-width:820px){.sticky{display:flex}body{padding-bottom:66px}}
+
+/* FOOTER */
+.foot{background:var(--char);color:#A8AEB6;padding-top:44px;padding-bottom:22px}
+.foot-top{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.14)}
+.foot-brand{display:flex;align-items:center;gap:11px;margin-bottom:12px}
+.foot-brand img{height:56px;width:56px;border-radius:50%;border:2px solid var(--tan);background:#fff}
+.foot-brand .fb-n{font-family:'Zilla Slab';font-weight:700;font-size:18px;color:#fff}
+.foot-brand .fb-n small{display:block;font-family:'Cabin';font-size:9px;letter-spacing:.14em;color:var(--tan);font-weight:700;text-transform:uppercase}
+.foot p{font-size:13.5px;max-width:330px;color:#8B9199}
+.foot-col h4{font-size:12.5px;letter-spacing:.11em;color:#fff;margin-bottom:11px;text-transform:uppercase;font-family:'Cabin'}
+.foot-col a{display:block;color:#A8AEB6;font-size:14px;padding:3px 0}
+.foot-col a:hover{color:var(--tan)}
+.foot-bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:18px;font-size:12px;color:#6E747C;align-items:center}
+.by{font-size:13.5px;color:#A8AEB6}
+.by a{color:var(--tan);font-family:'Zilla Slab';font-size:15px;font-weight:700}
+@media(max-width:760px){.foot-top{grid-template-columns:1fr;gap:22px}}
+</style>
+</head>
+<body>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M15 5.5a4 4 0 105.3 5.3l-3.9 3.9-6.5 6.5a2 2 0 01-2.8-2.8l6.5-6.5z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9z"/></symbol>
+  <symbol id="i-brake" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/><path d="M12 3v3.4M12 17.6V21M3 12h3.4M17.6 12H21M5.6 5.6l2.4 2.4M16 16l2.4 2.4M18.4 5.6L16 8M8 16l-2.4 2.4"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2.5" y="7.5" width="16" height="9" rx="2"/><path d="M18.5 10.5h2v3h-2"/><path d="M6 10v4M9.5 12h3"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/><path d="M9.6 4.6L12 7l2.4-2.4M9.6 19.4L12 17l2.4 2.4"/></symbol>
+  <symbol id="i-temp" viewBox="0 0 24 24"><path d="M10 13.5V5a2 2 0 014 0v8.5a4.5 4.5 0 11-4 0z"/><circle cx="12" cy="17.5" r="1.6" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-engine" viewBox="0 0 24 24"><path d="M4 12h2.5l2-3H13l2 3h3a2 2 0 012 2v3a2 2 0 01-2 2H6a2 2 0 01-2-2z"/><path d="M9 6h5M11.5 6v3M19 13.5h2v3h-2"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 2.5h2v5h-2z"/><path d="M9.5 7.5h5v4h-5z"/><path d="M11 11.5h2v4h-2z"/><path d="M12 15.5v6"/><path d="M10 17.5h4"/></symbol>
+  <symbol id="i-axle" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.6"/><circle cx="19" cy="12" r="2.6"/><path d="M7.6 12h8.8"/><path d="M9.5 9.5l1.5 5M14.5 9.5L13 14.5"/></symbol>
+  <symbol id="i-bearing" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3"/><circle cx="12" cy="5.6" r="1.3"/><circle cx="12" cy="18.4" r="1.3"/><circle cx="5.6" cy="12" r="1.3"/><circle cx="18.4" cy="12" r="1.3"/></symbol>
+  <symbol id="i-fuel" viewBox="0 0 24 24"><path d="M3.5 20V5a2 2 0 012-2h5a2 2 0 012 2v15"/><path d="M2.5 20h11"/><path d="M5.5 6.5h5v4h-5z"/><path d="M13 8h3a2 2 0 012 2v6a1.6 1.6 0 003.2 0V11l-2-2.6"/></symbol>
+  <symbol id="i-oil" viewBox="0 0 24 24"><path d="M12 3.5s6 6 6 10a6 6 0 11-12 0c0-4 6-10 6-10z"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></symbol>
+  <symbol id="i-steer" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.2"/><path d="M12 8.8V3.2M9.3 13.6L4.4 16.8M14.7 13.6l4.9 3.2"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.3a2.9 2.9 0 015.6 1c0 1.9-2.8 2.4-2.8 4"/><circle cx="12" cy="17.3" r=".9" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.8h3.6l1.8 4.4-2.2 1.4a11.6 11.6 0 005.2 5.2l1.4-2.2 4.4 1.8V18a2 2 0 01-2.2 2A16.4 16.4 0 013 6a2 2 0 012-2.2z"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 11.6a8.2 8.2 0 01-11.8 7.4L3.8 20.6l1.6-5.3A8.2 8.2 0 1121 11.6z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8.5V7a1.5 1.5 0 011.5-1.5H17V2.5h-2.5A4.5 4.5 0 0010 7v1.5H7.5V12H10v9.5h4V12h2.5l.5-3.5z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="M3.6 6.6L12 13l8.4-6.4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.8V12l3.2 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10l9-6 9 6v10a1 1 0 01-1 1H4a1 1 0 01-1-1z"/><path d="M9 21v-7h6v7"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20a6.5 6.5 0 0113 0"/><path d="M16.2 5.3a3.2 3.2 0 010 5.6"/><path d="M18.5 20a6.6 6.6 0 00-2.8-4.9"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-money" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.6v10.8M9.4 9.4a2.4 2.4 0 012.4-2h1.1a2 2 0 010 4h-2.1a2 2 0 000 4h1.1a2.4 2.4 0 002.4-2"/></symbol>
+</svg>
+
+<div class="topbar">
+  <div class="topbar-in">
+    <span><b>We come to you</b> &middot; Honest &amp; Reliable Mechanic Service &middot; Smyrna &amp; Murfreesboro</span>
+    <span>Call or text <a href="tel:+16154272172">615-427-2172</a></span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Litchford's Mobile Auto Repair home">
+      <img src="images/logo.jpg" width="560" height="560" alt="Litchford's Mobile Auto Repair">
+      <span class="bt">Litchford's<small>Mobile Auto Repair</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#checker">Symptom Checker</a>
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#work">Our Work</a>
+      <a href="#area">Area &amp; Hours</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-txt" href="sms:+16154272172?&body=Hi%20Litchford%27s%2C%20I%27d%20like%20to%20schedule%20a%20repair.%20"><svg class="ico" style="width:15px;height:15px"><use href="#i-msg"/></svg><span>Text</span></a>
+      <a class="nav-cta" href="tel:+16154272172"><svg class="ico" style="width:15px;height:15px"><use href="#i-phone"/></svg><span>Call Now</span></a>
+    </div>
+    <button class="nav-tog" aria-label="Menu" aria-expanded="false">&#9776;</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" style="padding-top:0;padding-bottom:0">
+    <div class="bg"></div>
+    <div class="wrap hero-in">
+      <span class="tag rv in"><svg class="ico" style="width:13px;height:13px;fill:currentColor"><use href="#i-star"/></svg> 4.8 Rated &middot; Family Owned &amp; Operated</span>
+      <h1 class="rv in d1">Skip the shop.<br><span class="r">We come to you.</span></h1>
+      <p class="sub rv in d2">Honest, reliable mobile mechanic service in Smyrna, Murfreesboro and surrounding areas. <b>20 years in the trade, 6 years mobile</b> — we fix it in your driveway, so you skip the tow and the waiting room.</p>
+      <div class="ctas rv in d2">
+        <a class="btn btn-red" href="tel:+16154272172"><svg class="ico"><use href="#i-phone"/></svg> Call 615-427-2172</a>
+        <a class="btn btn-ghost" href="sms:+16154272172?&body=Hi%20Litchford%27s%2C%20I%27d%20like%20to%20schedule%20a%20repair.%20"><svg class="ico"><use href="#i-msg"/></svg> Text Us</a>
+      </div>
+      <div class="chips rv in d3">
+        <span><svg class="ico"><use href="#i-check"/></svg>Convenience</span>
+        <span><svg class="ico"><use href="#i-check"/></svg>Transparency</span>
+        <span><svg class="ico"><use href="#i-check"/></svg>Quality Service</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <div class="trust">
+    <div class="wrap trust-in">
+      <div class="trust-i"><span class="ti"><svg class="ico"><use href="#i-wrench"/></svg></span><span>20 Years Experience<small>In the mechanic field</small></span></div>
+      <div class="trust-i"><span class="ti"><svg class="ico"><use href="#i-home"/></svg></span><span>6 Years Mobile<small>We come to you</small></span></div>
+      <div class="trust-i"><span class="ti"><svg class="ico"><use href="#i-users"/></svg></span><span>Family Owned<small>&amp; operated</small></span></div>
+      <div class="trust-i"><span class="ti"><svg class="ico" style="fill:currentColor"><use href="#i-star"/></svg></span><span>4.8 Rated<small>On Yelp</small></span></div>
+    </div>
+  </div>
+
+  <!-- SYMPTOM CHECKER -->
+  <section class="dx" id="checker">
+    <div class="wrap">
+      <span class="tag rv">Symptom Checker</span>
+      <h2 class="rv d1" style="margin-top:12px">What's your car doing?</h2>
+      <p class="lead rv d1">Tap what you're hearing or feeling. We'll tell you what usually causes it and what we'd check &mdash; then you can text it straight to Arthur.</p>
+
+      <div class="dx-grid">
+        <div class="rv">
+          <div class="syms" id="syms"></div>
+          <p class="dx-note">This is a guide, not a diagnosis &mdash; the same symptom can have more than one cause. That's exactly why we diagnose properly before quoting you anything.</p>
+        </div>
+
+        <div class="dxr rv d1" aria-live="polite">
+          <div class="dh">
+            <span class="di"><svg class="ico" id="dIco"><use href="#i-help" id="dUse"/></svg></span>
+            <div>
+              <h3 id="dTitle">Pick a symptom</h3>
+              <div class="dsub" id="dSub">Tap any of the options</div>
+            </div>
+          </div>
+          <div class="blk">
+            <h4>Common causes</h4>
+            <ul id="dCauses"><li>Select a symptom on the left and we'll break it down.</li></ul>
+          </div>
+          <div class="blk" id="dCheckBlk" style="display:none">
+            <h4>What we'd check</h4>
+            <ul id="dChecks"></ul>
+          </div>
+          <div class="note" id="dNote" style="display:none"><b>Good news:</b> <span id="dNoteTxt"></span></div>
+          <div class="dx-acts">
+            <a class="btn btn-red" id="dText" href="sms:+16154272172"><svg class="ico"><use href="#i-msg"/></svg> Text Us About This</a>
+            <a class="btn btn-out" href="tel:+16154272172"><svg class="ico"><use href="#i-phone"/></svg> Call 615-427-2172</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="tag">What We Fix</span>
+        <h2 style="margin-top:12px">Most repairs, right in your driveway</h2>
+        <p class="lead">From an oil change to a fuel pump &mdash; if it can be done on-site, we bring the tools and do it there.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc rv"><span class="si"><svg class="ico"><use href="#i-brake"/></svg></span><h3>Brakes</h3><p>Pads, rotors, calipers. The repair we do most &mdash; and the one you shouldn't put off.</p></div>
+        <div class="svc rv d1"><span class="si"><svg class="ico"><use href="#i-snow"/></svg></span><h3>A/C Service</h3><p>Recharges, compressors, condensers and cabin filters. Essential in a Tennessee summer.</p></div>
+        <div class="svc rv d2"><span class="si"><svg class="ico"><use href="#i-battery"/></svg></span><h3>Starting &amp; Charging</h3><p>Batteries, starters and alternators &mdash; replaced where the car sits, no tow needed.</p></div>
+        <div class="svc rv"><span class="si"><svg class="ico"><use href="#i-temp"/></svg></span><h3>Cooling System</h3><p>Radiators, thermostats and overheating issues sorted before they cost you an engine.</p></div>
+        <div class="svc rv d1"><span class="si"><svg class="ico"><use href="#i-engine"/></svg></span><h3>Diagnostics</h3><p>Check engine light? We diagnose in depth instead of guessing and charging you for parts you don't need.</p></div>
+        <div class="svc rv d2"><span class="si"><svg class="ico"><use href="#i-spark"/></svg></span><h3>Tune-Ups &amp; Ignition</h3><p>Spark plugs, coil packs, O2 sensors &mdash; misfires and rough idles fixed properly.</p></div>
+        <div class="svc rv"><span class="si"><svg class="ico"><use href="#i-fuel"/></svg></span><h3>Fuel System</h3><p>Fuel pumps and injectors for cars that crank but won't run right.</p></div>
+        <div class="svc rv d1"><span class="si"><svg class="ico"><use href="#i-oil"/></svg></span><h3>Oil &amp; Fluids</h3><p>Oil changes, fluids and filters &mdash; routine maintenance done at your home or workplace.</p></div>
+        <div class="svc rv d2"><span class="si"><svg class="ico"><use href="#i-axle"/></svg></span><h3>Axles, Bearings &amp; More</h3><p>CV axles, hub bearings, transmission repair and leak inspections. Ask &mdash; chances are we do it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="offer rv">
+        <div>
+          <span class="ot">Ask About Our</span>
+          <h3>Brake Special</h3>
+          <p>Front or rear brake pads on most makes and models. Rotors additional. Proper brake maintenance isn't optional &mdash; worn pads mean longer stops. Call or text to check availability.</p>
+          <div style="margin-top:18px;display:flex;gap:9px;flex-wrap:wrap">
+            <a class="btn btn-red" href="tel:+16154272172">Call to Book</a>
+            <a class="btn btn-ghost" href="sms:+16154272172?&body=Hi%20Litchford%27s%2C%20I%27d%20like%20to%20ask%20about%20the%20brake%20special.%20">Text About It</a>
+          </div>
+        </div>
+        <div class="price"><div class="p">$150</div><div class="l">Pads, most vehicles</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="why" id="why">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="tag">Why Litchford's</span>
+        <h2 style="margin-top:12px">Built on honesty<br>and reliability</h2>
+        <p class="lead">Skeptical about big box stores and dealerships? You should be. Here's the difference.</p>
+      </div>
+      <div class="vs">
+        <div class="vs-c them rv">
+          <h3><svg class="ico" style="color:var(--mute)"><use href="#i-x"/></svg> Dealerships &amp; Big Shops</h3>
+          <ul>
+            <li><svg class="ico"><use href="#i-x"/></svg> Often pressure you into repairs your vehicle may not need</li>
+            <li><svg class="ico"><use href="#i-x"/></svg> Don't always diagnose the issue in depth</li>
+            <li><svg class="ico"><use href="#i-x"/></svg> Price repairs at much higher rates</li>
+            <li><svg class="ico"><use href="#i-x"/></svg> You pay for the tow, then wait in a lobby</li>
+            <li><svg class="ico"><use href="#i-x"/></svg> A different face every visit</li>
+          </ul>
+        </div>
+        <div class="vs-c us rv d1">
+          <h3><svg class="ico" style="color:var(--tan)"><use href="#i-check"/></svg> Litchford's Mobile</h3>
+          <ul>
+            <li><svg class="ico"><use href="#i-check"/></svg> We diagnose in depth and tell you what actually needs doing</li>
+            <li><svg class="ico"><use href="#i-check"/></svg> Honest pricing that saves your hard-earned money</li>
+            <li><svg class="ico"><use href="#i-check"/></svg> No tow, no lobby &mdash; we come to your driveway</li>
+            <li><svg class="ico"><use href="#i-check"/></svg> 20 years of experience on every job</li>
+            <li><svg class="ico"><use href="#i-check"/></svg> Family owned &mdash; you deal with Arthur directly</li>
+          </ul>
+        </div>
+      </div>
+      <div class="why-grid">
+        <div class="why-c rv"><svg class="ico"><use href="#i-eye"/></svg><h3>Transparency</h3><p>You'll know what's wrong and why before you spend a dollar.</p></div>
+        <div class="why-c rv d1"><svg class="ico"><use href="#i-home"/></svg><h3>Convenience</h3><p>Home or workplace &mdash; we bring the shop to the car.</p></div>
+        <div class="why-c rv d2"><svg class="ico"><use href="#i-money"/></svg><h3>Fair Pricing</h3><p>No dealership markup, and no tow bill on top of the repair.</p></div>
+        <div class="why-c rv d3"><svg class="ico"><use href="#i-wrench"/></svg><h3>Quality Service</h3><p>Two decades in the trade. Done once, done right.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="tag">On The Job</span>
+        <h2 style="margin-top:12px">Out in the driveways of Middle TN</h2>
+        <p class="lead">Daily drivers, work trucks and weekend toys &mdash; all fixed on site. Tap any photo to view it larger.</p>
+      </div>
+      <div class="gal rv d1">
+        <div class="cell wide" data-img="images/g-truck.jpg">
+          <img src="images/g-truck.jpg" alt="Litchford's mechanic working on a Ford F-150 in a customer's driveway" loading="lazy">
+          <div class="cap"><small>Mobile Service</small>F-150 brake work, done on site</div>
+        </div>
+        <div class="cell" data-img="images/g-jeep.jpg">
+          <img src="images/g-jeep.jpg" alt="Lifted Jeep Wrangler serviced at a customer's home" loading="lazy">
+          <div class="cap"><small>Jeep</small>Built Wrangler, serviced at home</div>
+        </div>
+        <div class="cell" data-img="images/g-bronco.jpg">
+          <img src="images/g-bronco.jpg" alt="Classic red Ford Bronco serviced in a driveway" loading="lazy">
+          <div class="cap"><small>Classic</small>Vintage Bronco &mdash; we work on those too</div>
+        </div>
+      </div>
+      <p class="rv" style="margin-top:20px;font-size:14.5px">More on <a href="https://www.facebook.com/litchfordsmobileautorepair/" target="_blank" rel="noopener">Facebook</a> and <a href="https://www.instagram.com/litchfordsmobile/" target="_blank" rel="noopener">Instagram</a>.</p>
+    </div>
+  </section>
+
+  <!-- AREA / HOURS -->
+  <section id="area" style="background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="tag">Area &amp; Hours</span>
+        <h2 style="margin-top:12px">Smyrna, Murfreesboro<br>&amp; surrounding areas</h2>
+      </div>
+      <div class="hp">
+        <div class="hp-card rv">
+          <h3><svg class="ico"><use href="#i-clock"/></svg> Hours</h3>
+          <div class="hrow"><span>Monday &ndash; Friday</span><b>7:00 AM &ndash; 5:00 PM</b></div>
+          <div class="hrow closed"><span>Saturday</span><b>Closed</b></div>
+          <div class="hrow closed"><span>Sunday</span><b>Closed</b></div>
+          <div class="hrow"><span>Appointments</span><b style="color:var(--red)">Call or Text</b></div>
+        </div>
+        <div class="hp-card rv d1">
+          <h3><svg class="ico"><use href="#i-pin"/></svg> Where We Go</h3>
+          <p style="font-size:14px;margin-bottom:10px">Based in Smyrna, TN 37167 &mdash; mobile across Middle Tennessee.</p>
+          <div class="areas">
+            <span class="home">Smyrna</span><span>Murfreesboro</span><span>La Vergne</span>
+            <span>Christiana</span><span>Nolensville</span><span>Brentwood</span>
+            <span>Franklin</span><span>Nashville</span><span>+ Surrounding</span>
+          </div>
+          <p style="margin-top:12px;font-size:12.5px;color:var(--mute)">Not sure if we reach you? Give us a call &mdash; chances are we do.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="tag">Good To Know</span>
+        <h2 style="margin-top:12px">Common questions</h2>
+      </div>
+      <div class="faq rv d1">
+        <details class="faq-item" open>
+          <summary>How do I book you?</summary>
+          <div class="fb">Call, text, or send us a message &mdash; whatever's easiest. <a href="tel:+16154272172">615-427-2172</a> for calls and texts, or message us on <a href="https://www.facebook.com/litchfordsmobileautorepair/" target="_blank" rel="noopener">Facebook</a>. Tell us what the vehicle's doing and where it is, and we'll get you scheduled.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Do you really come to my house?</summary>
+          <div class="fb">Yes &mdash; that's the whole business. Home or workplace, we bring the tools and do the repair where your vehicle sits. It saves you a tow, a rental, and a day off work.</div>
+        </details>
+        <details class="faq-item">
+          <summary>What can't be done mobile?</summary>
+          <div class="fb">Most common repairs can be done on site &mdash; brakes, A/C, alternators, starters, batteries, radiators, spark plugs, fuel pumps, axles, bearings, oil and fluids. Some jobs need a lift or specialist equipment. Call or text and we'll tell you straight whether we can do it in your driveway.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Why should I use you instead of a dealership?</summary>
+          <div class="fb">Dealerships and big shops often price repairs at much higher rates, and many times they'll pressure you into repairs your vehicle doesn't need without diagnosing the issue in depth. We've built this company on honesty and reliability &mdash; you get a proper diagnosis, a fair price, and no tow bill.</div>
+        </details>
+        <details class="faq-item">
+          <summary>How much experience do you have?</summary>
+          <div class="fb">20 years in the mechanic field, and 6 years running Litchford's as a mobile mechanic. Family owned and operated.</div>
+        </details>
+        <details class="faq-item">
+          <summary>My A/C isn't blowing hard — is that expensive?</summary>
+          <div class="fb">Not always. We had a customer whose A/C wasn't blowing properly and the cause was a severely clogged cabin air filter &mdash; a cheap fix that got them straight back to cold air. That's the kind of thing a proper diagnosis catches before anyone sells you a compressor.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" style="padding-top:20px">
+    <div class="wrap">
+      <div class="cta rv">
+        <h2>Give us a call, text,<br><span class="t">or send a message.</span></h2>
+        <p>However's easiest for you &mdash; we'll get you back on the road.</p>
+        <div class="cta-opts">
+          <a class="opt primary" href="tel:+16154272172">
+            <svg class="ico"><use href="#i-phone"/></svg><div class="ot">Call</div><div class="os">615-427-2172</div>
+          </a>
+          <a class="opt" href="sms:+16154272172?&body=Hi%20Litchford%27s%2C%20I%27d%20like%20to%20schedule%20a%20repair.%20">
+            <svg class="ico"><use href="#i-msg"/></svg><div class="ot">Text</div><div class="os">615-427-2172</div>
+          </a>
+          <a class="opt" href="https://www.facebook.com/litchfordsmobileautorepair/" target="_blank" rel="noopener">
+            <svg class="ico"><use href="#i-fb"/></svg><div class="ot">Message</div><div class="os">On Facebook</div>
+          </a>
+          <a class="opt" href="mailto:litchfordsmobileautorepair@gmail.com">
+            <svg class="ico"><use href="#i-mail"/></svg><div class="ot">Email</div><div class="os">Send details</div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">
+          <img src="images/logo.jpg" width="560" height="560" alt="Litchford's Mobile Auto Repair">
+          <span class="fb-n">Litchford's<small>Automotive &amp; Mobile Repair</small></span>
+        </div>
+        <p>Providing honest &amp; reliable mechanic service. Family owned and operated, serving Smyrna, Murfreesboro and surrounding areas &mdash; we come to you.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Explore</h4>
+        <a href="#checker">Symptom Checker</a>
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#work">Our Work</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="tel:+16154272172">615-427-2172</a>
+        <a href="sms:+16154272172">Text Us</a>
+        <a href="mailto:litchfordsmobileautorepair@gmail.com">Email Us</a>
+        <a href="https://www.facebook.com/litchfordsmobileautorepair/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/litchfordsmobile/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>&copy; <span id="yr"></span> Litchford's Automotive &amp; Mobile Repair &middot; Smyrna, TN 37167 &middot; Family Owned &amp; Operated</span>
+      <span class="by">Website by <a href="https://www.facebook.com/profile.php?id=61586213690864" target="_blank" rel="noopener">BizzBooster</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CONTACT BAR -->
+<div class="sticky">
+  <a class="p" href="tel:+16154272172"><svg class="ico"><use href="#i-phone"/></svg>Call</a>
+  <a href="sms:+16154272172?&body=Hi%20Litchford%27s%2C%20I%27d%20like%20to%20schedule%20a%20repair.%20"><svg class="ico"><use href="#i-msg"/></svg>Text</a>
+  <a href="https://www.facebook.com/litchfordsmobileautorepair/" target="_blank" rel="noopener"><svg class="ico"><use href="#i-fb"/></svg>Message</a>
+</div>
+
+<div class="lb" id="lb"><button class="x" id="lbx" aria-label="Close">&times;</button><img id="lbimg" alt=""></div>
+
+<script>
+function safe(n,f){try{f()}catch(e){console.error('[LMR] '+n+':',e)}}
+var $=function(i){return document.getElementById(i)};
+var PHONE='+16154272172';
+
+safe('year',function(){ $('yr').textContent=new Date().getFullYear(); });
+
+safe('reveal',function(){
+  var io=new IntersectionObserver(function(e){
+    e.forEach(function(x){ if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);} });
+  },{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+});
+
+safe('nav',function(){
+  var t=document.querySelector('.nav-tog'), l=document.querySelector('.nav-links');
+  if(!t||!l) return;
+  t.addEventListener('click',function(){
+    var o=l.classList.toggle('open'); t.setAttribute('aria-expanded',o?'true':'false');
+  });
+  l.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){ l.classList.remove('open'); t.setAttribute('aria-expanded','false'); });
+  });
+});
+
+safe('lightbox',function(){
+  var lb=$('lb'), img=$('lbimg');
+  document.querySelectorAll('.gal .cell').forEach(function(c){
+    c.addEventListener('click',function(){ img.src=c.dataset.img; img.alt=c.querySelector('img').alt; lb.classList.add('on'); });
+  });
+  lb.addEventListener('click',function(){ lb.classList.remove('on'); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') lb.classList.remove('on'); });
+});
+
+/* ---------- SYMPTOM CHECKER ---------- */
+var SYM=[
+ {n:"Squealing or grinding when I brake",i:"i-brake",t:"Squealing / Grinding Brakes",s:"Braking",
+  c:["Worn brake pads (the squeal is the wear indicator doing its job)","Pads worn down to metal — that's the grinding","Scored or worn rotors","A sticking brake caliper"],
+  k:["Pad thickness on all four corners","Rotor surface and thickness","Caliper movement and slide pins","Brake fluid condition"],
+  g:"Brakes are our most common job and we do them right in your driveway. Ask about our brake special."},
+ {n:"Steering wheel shakes when braking",i:"i-steer",t:"Shaking Under Braking",s:"Braking",
+  c:["Warped brake rotors","Uneven pad deposits on the rotor","Sticking caliper causing uneven wear"],
+  k:["Rotor runout and thickness variation","Pad wear pattern","Caliper operation","Wheel torque"],
+  g:"Usually rotors — and rotors are a straightforward on-site replacement."},
+ {n:"Car won't start — just clicks",i:"i-battery",t:"Clicking, Won't Start",s:"Starting & Charging",
+  c:["Dead or failing battery","Loose or corroded battery terminals","Failing starter","Bad alternator that never recharged the battery"],
+  k:["Battery voltage and load test","Terminals and cables","Starter draw","Alternator charging output"],
+  g:"This is the classic no-tow-needed repair — we come to the car instead of you paying to move a car that won't move."},
+ {n:"Battery keeps dying",i:"i-battery",t:"Battery Keeps Dying",s:"Starting & Charging",
+  c:["Alternator not charging properly","Battery at the end of its life","A parasitic draw pulling power overnight"],
+  k:["Charging system output","Battery health","Parasitic draw test"],
+  g:"Replacing the battery when the alternator is the real problem is exactly the kind of thing we won't do to you."},
+ {n:"A/C isn't blowing cold",i:"i-snow",t:"A/C Not Cold",s:"A/C Service",
+  c:["Low refrigerant","Failing A/C compressor","Blocked or damaged condenser","Electrical or clutch fault"],
+  k:["System pressures","Compressor and clutch operation","Condenser condition","Leak inspection"],
+  g:"Nothing's worse than no cold air in this Tennessee heat. Recharges and A/C repairs are done at your place."},
+ {n:"A/C airflow is weak",i:"i-filter",t:"Weak A/C Airflow",s:"A/C Service",
+  c:["Clogged cabin air filter — very common and very cheap","Blower motor issue","Blocked vents or ducting"],
+  k:["Cabin air filter condition","Blower motor operation","Airflow at the vents"],
+  g:"We had a customer whose A/C wasn't blowing hard — the cabin filter was severely clogged. Cheap fix, cold air back. A dealer might have sold a lot more than that."},
+ {n:"Engine is overheating",i:"i-temp",t:"Overheating",s:"Cooling System",
+  c:["Low coolant or a leak","Failed thermostat","Radiator blocked or damaged","Water pump or cooling fan failure"],
+  k:["Coolant level and leaks","Thermostat operation","Radiator condition","Fan and water pump"],
+  g:"Don't drive on it — overheating turns cheap repairs into engines. Call us and we'll come to it."},
+ {n:"Check engine light is on",i:"i-engine",t:"Check Engine Light",s:"Diagnostics",
+  c:["O2 sensor fault","Misfire from coil packs or spark plugs","Fuel or emissions related fault","Dozens of other possibilities — the code is only the starting point"],
+  k:["Full code scan and live data","Which cylinder or circuit is actually at fault","Whether the part is genuinely failed"],
+  g:"A code tells you where to look, not what to replace. We diagnose in depth instead of throwing parts at it and billing you."},
+ {n:"Rough idle or misfire",i:"i-spark",t:"Rough Idle / Misfire",s:"Tune-Up",
+  c:["Worn spark plugs","Failing coil pack","Dirty or failing fuel injector","Vacuum leak"],
+  k:["Misfire counts per cylinder","Plug and coil condition","Fuel delivery","Vacuum leaks"],
+  g:"Plugs and coils are bread-and-butter mobile work — done in your driveway in a morning."},
+ {n:"Cranks but won't run",i:"i-fuel",t:"Cranks, Won't Run",s:"Fuel System",
+  c:["Failed fuel pump","Clogged filter or failing injectors","No spark — ignition side","Sensor fault"],
+  k:["Fuel pressure","Spark at the plugs","Injector operation","Relevant sensors"],
+  g:"We'll diagnose it where it sits rather than you paying to tow a car that won't start."},
+ {n:"Clicking noise when turning",i:"i-axle",t:"Clicking When Turning",s:"Drivetrain",
+  c:["Worn CV axle / CV joint","Torn CV boot that let the grease out"],
+  k:["CV joint play","Boot condition","Both sides for wear"],
+  g:"A classic CV axle symptom — and a repair we can do on site."},
+ {n:"Humming or roaring while driving",i:"i-bearing",t:"Humming / Roaring",s:"Drivetrain",
+  c:["Worn wheel hub bearing (gets louder with speed)","Tire wear or cupping"],
+  k:["Bearing play and noise per corner","Tire condition","Which corner it's actually coming from"],
+  g:"Hub bearings are a common one for us — replaced right where the car is parked."},
+ {n:"Oil change / service due",i:"i-oil",t:"Routine Maintenance",s:"Oil & Fluids",
+  c:["Scheduled oil change","Fluids and filters due","General maintenance interval"],
+  k:["Oil and filter","Fluid levels and condition","Filters","A quick look over while we're there"],
+  g:"Routine maintenance at your home or workplace — no waiting room, no upsell."},
+ {n:"Not sure — it's just not right",i:"i-help",t:"Something's Not Right",s:"Diagnostics",
+  c:["A noise, a smell, a feel — you know your car better than anyone","Could be anything, and that's fine"],
+  k:["We'll listen to what it's doing","Proper diagnosis before any quote","An honest answer either way"],
+  g:"You don't have to know what's wrong — that's our job. Tell us what it's doing and we'll figure it out."}
+];
+function txt(sym){
+  var b = sym
+    ? "Hi Litchford's, I'd like to book a mobile repair.\n\nMy car is doing this: "+sym.n+"\n\nVehicle (year/make/model): \nWhere it's parked: \n"
+    : "Hi Litchford's, I'd like to schedule a repair. ";
+  return 'sms:'+PHONE+'?&body='+encodeURIComponent(b);
+}
+safe('checker',function(){
+  var box=$('syms');
+  SYM.forEach(function(s,i){
+    var b=document.createElement('button');
+    b.className='sym'; b.type='button';
+    b.innerHTML='<svg class="ico"><use href="#'+s.i+'"/></svg>'+s.n;
+    b.addEventListener('click',function(){ pick(i); });
+    box.appendChild(b);
+  });
+  function pick(i){
+    var s=SYM[i];
+    document.querySelectorAll('.sym').forEach(function(b,j){ b.classList.toggle('on', j===i); });
+    $('dUse').setAttribute('href','#'+s.i);
+    $('dTitle').textContent=s.t;
+    $('dSub').textContent=s.s;
+    $('dCauses').innerHTML=s.c.map(function(x){return '<li>'+x+'</li>'}).join('');
+    $('dCheckBlk').style.display='';
+    $('dChecks').innerHTML=s.k.map(function(x){return '<li>'+x+'</li>'}).join('');
+    $('dNote').style.display='';
+    $('dNoteTxt').textContent=s.g;
+    $('dText').href=txt(s);
+  }
+  $('dText').href=txt(null);
+});
+</script>
+</body>
+</html>

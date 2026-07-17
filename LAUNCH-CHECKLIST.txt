@@ -1,0 +1,41 @@
+=========================================================
+  LAUNCH CHECKLIST — Litchford's Automotive & Mobile Repair
+  by BizzBooster
+=========================================================
+
+STEP 1 — CREATE THE REPO
+  - github.com -> "+" -> New repository
+  - Name: litchfords-mobile-auto  |  Public  |  do NOT initialize
+
+STEP 2 — UPLOAD (index.html + README.md + the images FOLDER)
+  - Add file -> Upload files
+  - Drag: index.html, README.md, and the whole `images` folder
+  - index.html must sit in the ROOT, images/ beside it
+  - Commit changes
+
+STEP 3 — TURN ON PAGES
+  - Settings -> Pages -> Deploy from a branch -> main / (root) -> Save
+
+STEP 4 — LINK (~1-2 min)
+  - https://YOUR_USERNAME.github.io/litchfords-mobile-auto/
+
+STEP 5 — TEST ON YOUR PHONE (this one is mobile-first)
+  [ ] STICKY BAR at the bottom: Call | Text | Message — always visible
+  [ ] Tap Call -> dials 615-427-2172
+  [ ] Tap Text -> messages app opens with text already written
+  [ ] Tap Message -> opens their Facebook page
+  [ ] SYMPTOM CHECKER: tap "Squealing or grinding when I brake"
+      -> panel fills in causes + what we'd check
+      -> tap "Text Us About This" -> the SYMPTOM is already in the message
+  [ ] Hero text has clear space on the left (no edge-hugging)
+  [ ] Nav: Text + Call buttons visible at every width; hamburger opens
+  [ ] Gallery photos open in the lightbox
+
+STEP 6 — CONFIRM WITH ARTHUR
+  [ ] Is the $150 BRAKE SPECIAL still running? (it was posted as a
+      limited-time offer). If not, remove the OFFER section.
+  [ ] Are the hours right? Yelp: Mon-Fri 7am-5pm, Sat/Sun closed.
+  [ ] REVIEW TEXT — 4.8 from 4 Yelp reviews but no text available, so there
+      are no testimonials. His own post says "check out the impeccable
+      reviews" — get that text and it goes straight on the site.
+=========================================================
